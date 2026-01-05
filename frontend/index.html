@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart To-Do Scheduler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>Smart To-Do Scheduler</h1>
+
+    <input id="task" type="text" placeholder="Task name">
+    <input id="deadline" type="number" placeholder="Deadline (days)">
+    <input id="importance" type="number" placeholder="Importance (1-5)">
+    <input id="urgency" type="number" placeholder="Urgency (1-5)">
+
+    <button onclick="addTask()">Add Task</button>
+
+    <h3>Scheduled Tasks</h3>
+    <div id="taskList"></div>
+
+    <h3>Completed Tasks</h3>
+    <div id="completedList"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
